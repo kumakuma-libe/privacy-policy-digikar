@@ -10,7 +10,7 @@
 | ファイル | 対象の拡張機能 | 公開URL |
 |---|---|---|
 | `index.html` | **デジカル尿検査自動計算**（digikar-urine-calc） | https://kumakuma-libe.github.io/privacy-policy-digikar/ |
-| `doc-maker.html` | **デジカル書類作成くん**（digikar-doc-maker） | https://kumakuma-libe.github.io/privacy-policy-digikar/doc-maker.html |
+| `doc-maker.html` | **書類作成くん for デジカル**（digikar-doc-maker・旧名 デジカル書類作成くん） | https://kumakuma-libe.github.io/privacy-policy-digikar/doc-maker.html |
 | `ishi-irekaekun.html` | **DigiKar 医師入れ替えくん**（digikar-ishi-irekaekun） | https://kumakuma-libe.github.io/privacy-policy-digikar/ishi-irekaekun.html |
 | `digisma-yoyaku-chosei-kun.html` | **デジスマ予約調整くん**（digisma-yoyaku-chosei-kun） | https://kumakuma-libe.github.io/privacy-policy-digikar/digisma-yoyaku-chosei-kun.html |
 | `digisma-wakuire.html` | **デジスマ枠入れくん**（digisma-wakuire） | https://kumakuma-libe.github.io/privacy-policy-digikar/digisma-wakuire.html |
